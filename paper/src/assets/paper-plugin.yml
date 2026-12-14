@@ -1,0 +1,43 @@
+name: "Commander"
+version: "${version}"
+api-version: "1.21"
+main: "net.thenextlvl.commander.paper.CommanderPlugin"
+load: "STARTUP"
+authors: ["NonSwag"]
+website: "${url}"
+folia-supported: true
+permissions:
+  commander.admin:
+    children:
+      - "commander.command.hide"
+      - "commander.command.permission.query"
+      - "commander.command.permission.reset"
+      - "commander.command.permission.set"
+      - "commander.command.permission.unset"
+      - "commander.command.register"
+      - "commander.command.reload"
+      - "commander.command.reveal"
+      - "commander.command.save"
+      - "commander.command.unregister"
+  commander.command.hide:
+    children: ["commander.command"]
+  commander.command.permission:
+    children: ["commander.command"]
+  commander.command.permission.query:
+    children: ["commander.command.permission"]
+  commander.command.permission.reset:
+    children: ["commander.command.permission"]
+  commander.command.permission.set:
+    children: ["commander.command.permission"]
+  commander.command.permission.unset:
+    children: ["commander.command.permission"]
+  commander.command.register:
+    children: ["commander.command"]
+  commander.command.reload:
+    children: ["commander.command"]
+  commander.command.reveal:
+    children: ["commander.command"]
+  commander.command.save:
+    children: ["commander.command"]
+  commander.command.unregister:
+    children: ["commander.command"]
