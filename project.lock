@@ -99,7 +99,7 @@
     } },
     "maven-publish": { "packages": {
       "dev.jpm:jpm-api": { "version": "0.12.1", "sha256": "02964c5126079d0780cb81f4d2aad7beb86806e82ac33a1f8f98e590b3548150", "pom": "52a9d2d150d7dd6861ec80a8de88afd31470ab97858afa51902823af54970f6f", "repository": "https://repo.thenextlvl.net/releases/" },
-      "github:java-package-manager/maven-publish": { "version": "0.9.0", "tag": "0.9.0", "commit": "f09b4099a4a77de58bd821fbab42b393c0c75ec3", "dependencies": { "dev.jpm:jpm-api": "compile" } }
+      "github:java-package-manager/maven-publish": { "version": "0.9.2", "tag": "0.9.2", "commit": "a96db648fd78bd39057ade5e641e9560ad80c591", "dependencies": { "dev.jpm:jpm-api": "compile" } }
     } },
     "mc-publish": { "packages": {
       "dev.jpm:jpm-api": { "version": "0.17.0", "sha256": "84a29c15e7e318e9949268c5dd970b2411adf34d8b8e5b4bd50efdd771086b8f", "pom": "e96541c47c4265aada480003b5a51f0faec4edba01797f15f02dfe3e21445ce8", "repository": "https://repo.thenextlvl.net/releases/" },
